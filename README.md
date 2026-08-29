@@ -70,7 +70,7 @@ Therefore, proper weight initialization remains important.
 
 ---
 
-## ⚙️ Weight Initialization
+## Weight Initialization
 
 The notebook uses **non-zero/random weight initialization** instead of initializing every weight to zero.
 
@@ -86,7 +86,7 @@ In practical neural networks, initialization methods such as **Xavier/Glorot ini
 
 ---
 
-## 🏗️ Model Architecture
+## Model Architecture
 
 The ANN follows a structure similar to:
 
@@ -118,7 +118,7 @@ Output Layer
 
 ---
 
-## 🔄 Project Workflow
+## Project Workflow
 
 1. Load the U-Shape dataset
 2. Explore the dataset
@@ -133,7 +133,7 @@ Output Layer
 
 ---
 
-## 📈 Key Observations
+## Key Observations
 
 * Non-zero initialization breaks the symmetry between neurons.
 * Different neurons can learn different patterns.
@@ -144,7 +144,7 @@ Output Layer
 
 ---
 
-## 💡 Key Learnings
+## Key Learnings
 
 ### 1. Initialization Matters
 
@@ -168,7 +168,7 @@ Xavier/Glorot initialization is commonly suitable for activation functions such 
 
 ---
 
-## 🆚 Zero vs Non-Zero Initialization
+## Zero vs Non-Zero Initialization
 
 | Property         | Zero Initialization | Non-Zero Initialization |
 | ---------------- | ------------------- | ----------------------- |
@@ -181,7 +181,7 @@ Xavier/Glorot initialization is commonly suitable for activation functions such 
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * NumPy
@@ -194,7 +194,7 @@ Xavier/Glorot initialization is commonly suitable for activation functions such 
 
 ---
 
-## 📚 Concepts Covered
+## Concepts Covered
 
 * Artificial Neural Networks
 * Weight Initialization
@@ -212,7 +212,7 @@ Xavier/Glorot initialization is commonly suitable for activation functions such 
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 After completing this project, I gained a better understanding of:
 
@@ -226,7 +226,7 @@ After completing this project, I gained a better understanding of:
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 Possible extensions include:
 
@@ -242,7 +242,7 @@ Possible extensions include:
 
 ---
 
-## 🎯 Project Purpose
+## Project Purpose
 
 This project is part of my **Deep Learning learning journey**, where I am studying neural networks by understanding their fundamental components rather than treating them as black boxes.
 
@@ -252,7 +252,7 @@ By experimenting with non-zero initialization and Tanh activation, the project p
 
 ---
 
-## ⭐ Final Takeaway
+## Final Takeaway
 
 **Non-zero initialization allows neurons to start differently, break symmetry, and learn different representations.**
 
